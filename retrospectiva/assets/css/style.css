@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Jim+Nightshade&family=Jomhuria&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jim+Nightshade&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+} 
+body{
+    background-color: rgb(229, 222, 255);
+}
+header{
+    
+    padding-bottom: 50px;
+    background-color: rgb(40, 39, 95);
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: aliceblue;
+    font-size: 20px;
+
+}
+header p{
+    margin-top: 20px;
+    font-family: 'Jim Nightshade';
+    font-size: 35px;
+    
+}
+.imgheader img{
+    width: 180px;
+    margin-top: 30px;
+    
+}
+section{
+    
+}
+.titulo{
+    background-color: #53527C;
+    color: aliceblue;
+    font-size: 35px;
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    margin-left: 38%;
+    width: 384px;
+    height: 94px;
+    border-radius: 5px;
+}
+.titulo h1{
+    font-family: "Jomhuria";
+    padding-top: 10px;
+}
+
+.p1{
+    background-color: #53527C;
+    width: 500px;
+    padding: 10px 10px;
+    align-items: center;
+    color: aliceblue;
+    font-size: 20px;
+    border-radius: 5px;
+    margin-left: 35%;
+}
+.r1{
+     background-color: rgb(212, 211, 255);
+    width: 1000px;
+    padding: 10px 10px;
+    align-items: center;
+    color: rgb(22, 34, 44);
+    font-size: 20px;
+    border-radius: 5px;
+    margin-left: 20%;
+    margin-bottom: 30px;
+}
+
+.p2{
+    background-color: #53527C;
+    width: 650px;
+    padding: 10px 10px;
+    align-items: center;
+    color: aliceblue;
+    font-size: 20px;
+    border-radius: 5px;
+    margin-left: 30%;
+}
+.r2{
+     background-color: rgb(212, 211, 255);
+    width: 1000px;
+    padding: 10px 10px;
+    align-items: center;
+    color: rgb(22, 34, 44);
+    font-size: 20px;
+    border-radius: 5px;
+    margin-left: 20%;
+    margin-bottom: 30px;
+}
+
+.p3{
+    background-color: #53527C;
+    width: 650px;
+    padding: 10px 10px;
+    align-items: center;
+    color: aliceblue;
+    font-size: 20px;
+    border-radius: 5px;
+    margin-left: 30%;
+}
+.r3{
+     background-color: rgb(212, 211, 255);
+    width: 1000px;
+    padding: 10px 10px;
+    align-items: center;
+    color: rgb(22, 34, 44);
+    font-size: 20px;
+    border-radius: 5px;
+    margin-left: 20%;
+    margin-bottom: 30px;
+}
+
+.p4{
+    background-color: #53527C;
+    width: 650px;
+    padding: 10px 10px;
+    align-items: center;
+    color: aliceblue;
+    font-size: 20px;
+    border-radius: 5px;
+    margin-left: 30%;
+}
+.r4{
+     background-color: rgb(212, 211, 255);
+    width: 1000px;
+    padding: 10px 10px;
+    align-items: center;
+    color: rgb(22, 34, 44);
+    font-size: 20px;
+    border-radius: 5px;
+    margin-left: 20%;
+    margin-bottom: 30px;
+}
+
+.banner{
+    margin-bottom: 80px;
+    
+}
